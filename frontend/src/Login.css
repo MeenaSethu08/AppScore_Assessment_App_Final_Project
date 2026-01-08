@@ -1,0 +1,93 @@
+/* src/components/Login.css */
+.body{
+    background-color: #f4f7f6; /* Soft professional grey/blue background */
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.login-wrapper {
+    display: flex !important; /* Force flex display */
+    justify-content: center !important;
+    align-items: center !important;
+    min-height: 100vh !important;
+    background-color: #f7f7f7 !important; 
+}
+.branded-header {
+    margin-bottom: 25px !important; /* Space below the whole header block */
+}
+
+.company-name {
+    font-size: 1.2em !important;
+    font-weight: 700 !important;
+    color: #4f46e5 !important; /* Use your primary brand color (blue from the buttons) */
+    margin-bottom: 5px !important; 
+}
+
+.form-title {
+    font-size: 1.8em !important;
+    font-weight: 600 !important;
+    color: #333 !important;
+    /* Ensure the h2 title's margin is tight below the company name */
+    margin-top: 0 !important; 
+    margin-bottom: 0 !important; 
+}
+.login-container {
+    background: #ffffff !important;
+    padding: 40px !important;
+    border-radius: 12px !important;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1) !important;
+    width: 100% !important;
+    max-width: 400px !important; /* Force width constraint */
+    text-align: center !important;
+}
+
+/* Ensure form controls and button have full width if needed */
+.form-control, .btn-primary {
+    width: 100% !important;
+    box-sizing: border-box !important;
+}
+
+/* You can keep the rest of your original CSS here */
+.login-container h2 {
+    margin-bottom: 30px;
+    font-size: 1.8em;
+    color: #333;
+}
+.form-group {
+    text-align: left;
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 600;
+    color: #555;
+}
+
+.form-control {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    box-sizing: border-box;
+}
+
+.btn-primary {
+    width: 100%;
+    padding: 12px;
+    background-color: #4f46e5; /* Primary color */
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 1.1em;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.btn-primary:hover {
+    background-color: #4338ca;
+}
+
+.register-link {
+    margin-top: 20px;
+    font-size: 0.9em;
+}

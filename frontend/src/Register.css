@@ -1,0 +1,103 @@
+/* --- src/components/Register.css (FINAL EXTREME COMPACT VERSION) --- */
+
+.login-wrapper {
+    /* Full-screen centering */
+    display: flex !important; 
+    justify-content: center !important;
+    align-items: center !important;
+    /* CRITICAL: Ensure it covers only the viewport height */
+    min-height: 100vh !important; 
+    background-color: #f7f7f7 !important; 
+}
+
+.login-container {
+    background: #ffffff !important;
+    /* CRITICAL: MINIMUM VERTICAL PADDING (20px top/bottom) */
+    padding: 20px 40px !important; 
+    border-radius: 12px !important;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1) !important;
+    width: 100% !important;
+    max-width: 400px !important; 
+    text-align: center !important;
+    /* CRITICAL: Set margin to auto to ensure centering is perfect */
+    margin: auto !important; 
+}
+
+/* Ensure form controls and button have full width */
+.form-control, .btn-primary {
+    width: 100% !important;
+    box-sizing: border-box !important;
+}
+
+/* --- BRANDING SPACING (Zero Margins for Control) --- */
+
+.branded-header {
+    /* Space below the whole header block */
+    margin-bottom: 12px !important; /* Controlled space below the header */
+}
+
+/* EXTREME FIX: Remove all default margins from h1 and h2 */
+.company-name, .form-title {
+    margin: 0 !important;
+}
+
+.company-name {
+    font-size: 1.2em !important;
+    font-weight: 700 !important;
+    color: #4f46e5 !important;
+    margin-bottom: 3px !important; /* Only controlled space between name and title */
+}
+
+.form-title {
+    font-size: 1.6em !important;
+    font-weight: 600 !important;
+    color: #333 !important;
+}
+
+/* --- FORM FIELD SPACING (Zero Margins for Control) --- */
+
+.form-group {
+    text-align: left !important;
+    /* CRITICAL: Tight space between form blocks */
+    margin-bottom: 2px !important; 
+}
+
+/* EXTREME FIX: Remove all default margins from label */
+.form-group label {
+    display: block !important;
+    margin: 0 !important; 
+    /* CRITICAL: Add back controlled space only below the label */
+    padding-bottom: 2px !important; 
+    font-weight: 600 !important;
+    color: #555 !important;
+}
+
+.form-control {
+    width: 100%;
+    padding: 10px; 
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    box-sizing: border-box;
+}
+
+/* --- BUTTON AND LINK SPACING (Zero Margins for Control) --- */
+
+/* CRITICAL: Set the button margin to control the space above it */
+.login-container .btn-primary {
+    margin-top: 10px !important; 
+    margin-bottom: 0px !important; 
+    padding: 12px;
+    border: none;
+    border-radius: 6px;
+    font-size: 1.1em;
+    cursor: pointer;
+    background-color: #4f46e5; /* Base color, overwritten by JSX for Register */
+}
+
+/* EXTREME FIX: Remove all default margins from paragraph tag */
+.login-container p {
+    margin: 0 !important;
+    /* CRITICAL: Add back controlled space above the link */
+    padding-top: 5px !important; 
+    font-size: 0.9em !important;
+}

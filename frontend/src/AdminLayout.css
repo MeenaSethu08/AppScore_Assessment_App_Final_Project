@@ -1,0 +1,167 @@
+/* src/components/AdminLayout.css */
+.admin-layout {
+    display: flex;
+    min-height: 100vh;
+    background-color: #f4f6fa; /* Light background for the main area */
+}
+
+/* --- Sidebar Styling --- */
+.admin-sidebar {
+    width: 250px;
+    background-color: #ffffff;
+    box-shadow: 2px 0 5px rgba(0, 0, 0, 0.05);
+    padding: 20px 0;
+    display: flex;
+    flex-direction: column;
+}
+
+.sidebar-header {
+    display: flex;
+    align-items: center;
+    padding: 0 20px 30px;
+    border-bottom: 1px solid #eee;
+    margin-bottom: 20px;
+}
+
+.logo-icon {
+    font-size: 24px;
+    margin-right: 10px;
+}
+
+.sidebar-nav {
+    flex-grow: 1; /* Pushes sign-out to the bottom */
+}
+
+.nav-item {
+    display: flex;
+    align-items: center;
+    padding: 12px 20px;
+    margin: 5px 0;
+    text-decoration: none;
+    color: #4a4a68;
+    font-weight: 500;
+    transition: background-color 0.2s, color 0.2s;
+}
+
+.nav-item:hover {
+    background-color: #f0f0f5;
+    color: #4f46e5;
+}
+
+.nav-item.active {
+    color: #4f46e5; /* Primary accent color */
+    background-color: #f0f0f5;
+    border-left: 4px solid #4f46e5;
+    padding-left: 16px; /* Adjust padding due to border */
+}
+
+.nav-item .icon {
+    margin-right: 10px;
+    font-size: 18px;
+}
+
+/* --- Sign Out Styling --- */
+.signout-section {
+    padding: 20px;
+    border-top: 1px solid #eee;
+}
+
+.signout-btn {
+    display: flex;
+    align-items: center;
+    width: 100%;
+    background: none;
+    border: none;
+    padding: 10px 0;
+    color: #4a4a68;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: 500;
+    transition: color 0.2s;
+}
+
+.signout-btn:hover {
+    color: #d9534f; /* Danger red for sign out */
+}
+
+/* --- Main Content Styling --- */
+.admin-main-content {
+    flex-grow: 1;
+    padding: 20px;
+}
+
+.admin-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #ffffff;
+    padding: 15px 20px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+.header-search input {
+    padding: 8px 15px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    width: 300px;
+}
+
+.user-info {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.user-role {
+    color: #888;
+    font-size: 0.9em;
+}
+
+.user-avatar {
+    width: 36px;
+    height: 36px;
+    background-color: #4f46e5;
+    border-radius: 50%;
+    /* Placeholder for the actual image */
+}
+
+.content-body {
+    padding: 0; /* Remove default padding here as the dashboard components will manage their internal spacing */
+}
+
+
+/* Sidebar subtle animation */
+.nav-item {
+    position: relative;
+    overflow: hidden;
+}
+
+.nav-item::after {
+    content: '';
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    height: 100%;
+    width: 0;
+    background: rgba(79, 70, 229, 0.1);
+    transition: width 0.3s ease;
+}
+
+.nav-item:hover::after {
+    width: 100%;
+}
+
+/* Make the sidebar container look detached and modern */
+.admin-sidebar {
+    background: #ffffff;
+    border-right: 1px solid rgba(0,0,0,0.05);
+}
+
+.nav-item.active {
+    background: linear-gradient(to right, #f8faff, #f0f4ff);
+    color: #4f46e5;
+    border-left: 4px solid #4f46e5;
+    font-weight: 700;
+}
